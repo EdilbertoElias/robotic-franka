@@ -1,3 +1,10 @@
+> Fork of [MBGustav/robotic-franka](https://github.com/MBGustav/robotic-franka), a group project of the Apprentissage robotique course at ENSTA Paris (Gustavo, Lucas and me).
+>
+> **My part: control of the Franka Hand gripper**, with the same interface in Gazebo and on the real robot:
+> - `aided_building_gripper` package: simulated server for the `franka_gripper` actions (homing, move, grasp, gripper_action, stop) and a command-line test tool; gripper controller and Franka Hand enabled in the Gazebo URDF ([eea6cc4](https://github.com/MBGustav/robotic-franka/commit/eea6cc4))
+> - grasp test with a 20 mm cylinder in Gazebo and fixes found during the tests ([49a7e23](https://github.com/MBGustav/robotic-franka/commit/49a7e23))
+> - real-robot bringup (`real.launch.py`) with the same topics and actions as the simulation ([c40bb11](https://github.com/MBGustav/robotic-franka/commit/c40bb11))
+
 # Aided Building - base ROS 2 + Gazebo
 
 Base inicial do projeto **Human-Robot Collaborative Manual Soldering & Dynamic Trust Assessment** para um robô Franka. Nesta etapa o ambiente é totalmente simulado no Gazebo, a percepção é sintética e o pipeline de confiança e segurança já roda de ponta a ponta.
@@ -10,7 +17,7 @@ O projeto será dividido em três frentes de trabalho:
 | --- | --- | --- |
 | 1 | Gustavo | Planejamento e movimentação do robô |
 | 2 | Lucas | Captura de dados da mão do trabalhador e da posição da placa de trabalho |
-| 3 | Edilberto | Leitura da face com câmera adicional para capturar as expressões do operador |
+| 3 | Edilberto | Controle da garra (Franka Hand), na simulação e no robô real |
 
 ## Escopo desta base
 
